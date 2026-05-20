@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShopLocal | Modern African Retail</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#3e6b57",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#313030",
+                        "surface-tint": "#a93622",
+                        "primary-container": "#c74c35",
+                        "inverse-primary": "#ffb4a5",
+                        "secondary": "#3a6753",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-secondary-fixed": "#002115",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary-container": "#fffbff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#baebd1",
+                        "on-background": "#1c1b1b",
+                        "primary-fixed-dim": "#ffb4a5",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffddb5",
+                        "on-tertiary-fixed": "#2a1800",
+                        "primary": "#a63420",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-low": "#f6f3f2",
+                        "on-surface": "#1c1b1b",
+                        "on-surface-variant": "#58413d",
+                        "on-tertiary-fixed-variant": "#633f00",
+                        "secondary-fixed-dim": "#a1d1b9",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#bcedd4",
+                        "tertiary-container": "#a16900",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "surface-container-high": "#eae7e7",
+                        "tertiary": "#805200",
+                        "outline": "#8c716c",
+                        "surface-bright": "#fcf9f8",
+                        "background": "#fcf9f8",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#881e0d",
+                        "surface": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#ffdad3",
+                        "outline-variant": "#dfbfb9",
+                        "on-primary-fixed": "#3f0300",
+                        "on-secondary-fixed-variant": "#214f3d",
+                        "surface-container": "#f0eded",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "margin-mobile": "20px",
+                        "md": "24px",
+                        "margin-desktop": "80px",
+                        "sm": "12px",
+                        "gutter-mobile": "16px",
+                        "xs": "4px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Montserrat"],
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-xl": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        .terracotta-shadow { box-shadow: 0 10px 30px -10px rgba(166, 52, 32, 0.15); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full sticky top-0 z-50 bg-surface/90 backdrop-blur-md shadow-sm border-b border-outline-variant/30">
+<div class="font-headline-md text-headline-md font-bold text-primary">ShopLocal</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1 transition-colors" href="#">Fashion</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Electronics</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Beauty</a>
+</nav>
+<div class="flex items-center gap-md">
+<button aria-label="Search" class="p-base rounded-full hover:bg-surface-container transition-colors scale-95 active:scale-90">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+<div aria-label="Cart" class="relative p-base rounded-full hover:bg-surface-container transition-colors cursor-pointer scale-95 active:scale-90">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+<span class="absolute top-1 right-1 w-4 h-4 bg-primary text-on-primary text-[10px] flex items-center justify-center rounded-full font-bold">2</span>
+</div>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant object-cover" data-alt="A close-up professional portrait of a stylish young African woman with a warm, confident expression. She is set against a softly blurred urban background with warm sunlight. The lighting is bright and high-key, aligning with a modern, high-end retail aesthetic using soft terracotta and golden skin tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDchDXgvJ5GfHF8IejlohiQ9ndSVWGbPNSQVhPmld_cg1OF7jFmPtgXJk8zZGNU8-zKcsPE0fqYrgyhHFUcvXkF6_SqxBMXisY3_qIoc1CpvvjmMd9OgV_vMuoBpGhjsZOzlDF06Buj9L9skBbObepr1vbeTdsdLFXr2-47Xkv3vVS2SGfmr3gctcobCYKaZLLgtEFOip_tgiLssjjYxjzQaJJt5tFQliQO9nfynuKOoHYIW2uioxE65jyTar6_j1XQZwI0u6CSPVh_"/>
+</div>
+</header>
+<!-- Category Bar -->
+<div class="bg-surface py-sm border-b border-outline-variant/20 sticky top-[72px] z-40">
+<div class="flex overflow-x-auto no-scrollbar gap-md px-margin-mobile md:px-margin-desktop">
+<button class="flex items-center gap-xs whitespace-nowrap bg-secondary-container text-on-secondary-container px-md py-base rounded-full font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">checkroom</span> Fashion
+            </button>
+<button class="flex items-center gap-xs whitespace-nowrap bg-surface-container hover:bg-surface-container-high px-md py-base rounded-full font-label-md text-label-md transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">devices</span> Electronics
+            </button>
+<button class="flex items-center gap-xs whitespace-nowrap bg-surface-container hover:bg-surface-container-high px-md py-base rounded-full font-label-md text-label-md transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chair</span> Home Decor
+            </button>
+<button class="flex items-center gap-xs whitespace-nowrap bg-surface-container hover:bg-surface-container-high px-md py-base rounded-full font-label-md text-label-md transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">brush</span> Beauty
+            </button>
+<button class="flex items-center gap-xs whitespace-nowrap bg-surface-container hover:bg-surface-container-high px-md py-base rounded-full font-label-md text-label-md transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">shopping_basket</span> Groceries
+            </button>
+</div>
+</div>
+<main>
+<!-- Hero Banner -->
+<section class="relative h-[500px] md:h-[600px] w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A vibrant, wide-angle lifestyle shot of a high-end fashion boutique in Lagos. The space is filled with colorful, modern African textile patterns and minimalist wood displays. The lighting is warm and golden, highlighting a sophisticated terracotta and moss green color palette. The mood is aspirational, professional, and welcoming, perfectly capturing a modern retail experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwk8oQ7ISQ76ZfH3V8ILQ_sRzJ1XUj245EdxiUILYhFZXaj49XenfQcH6Huo4aWGwtV1bkohPs6Knn99X6a-7LOqjmCXX-vNlfyj4Z1y2KJSv_md1L36wgS16hzjL504a-RdZAFjaewA-9FAiHp8UvC9sS55uGIY_yWNbIgaMbPBI9Kt3zsuIOVByy47IhEJcZyNUPur6N2d5DwlPDopxKwoiciWyIVjD34cRb5xNL_tJgIS4-9a3BJdynodsQ3VfNXZ_hXFRsEXJ0"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent flex items-center px-margin-mobile md:px-margin-desktop">
+<div class="max-w-xl space-y-md">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed px-base py-xs rounded uppercase tracking-wider">New Season</span>
+<h1 class="font-headline-xl text-headline-xl md:text-headline-xl text-on-surface leading-tight">Elevate Your Everyday Essentials</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Discover a curated collection of local craftsmanship and international quality, delivered straight to your door.</p>
+<button class="bg-primary text-on-primary px-lg py-md rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all terracotta-shadow flex items-center gap-sm">
+                        Shop Latest Arrivals <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-lg px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Products</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Handpicked favorites for you</p>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline">
+                    View All <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Product Card 1 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant/30 hover:shadow-lg transition-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A crisp, high-resolution product shot of a premium handcrafted leather bag with intricate African patterns. The bag sits on a clean, white minimalist surface with soft terracotta-toned shadows. The lighting is diffused and natural, emphasizing the texture and professional craftsmanship of the leather. The overall aesthetic is clean, modern, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD3_pWOrGrEqXQ6V009bi7BWKTq0Ozl_V2sunLXdDRpiP262FRTyvelrN52_k5MpxzEsWAIZNzTLlRmTgN_hyxMaME7w7N4Jy-eWHsOxOmOWpsDvLIzk9GAbvcdFbmQOHkBQGzR4OwzuedPbErUJRONSABvVh5Vk10diIiISnkQmFcMO7tlnTLkDJISXUxCe7o1uk6tRRq2JWQGfgDwUuwwoocy4Mxnzc8V7C36RHKSA8n1crkzVm9ybGy4v_dZipplemL8HOk4FgS"/>
+<span class="absolute top-base left-base bg-secondary text-on-secondary px-sm py-xs rounded-full font-label-md text-[12px] uppercase">New</span>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Heritage Tote</h3>
+<p class="font-body-md text-body-md font-bold text-primary">KSh 4,500</p>
+<button class="w-full bg-[#25D366] text-white py-base rounded-lg flex items-center justify-center gap-sm font-label-md hover:brightness-110 transition-all">
+                             Order via WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant/30 hover:shadow-lg transition-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern smartphone resting on a minimalist desk with a warm wooden texture. The device is surrounded by soft ambient lighting that highlights its clean metallic finish and professional design. The color palette incorporates soft grays and warm earth tones, creating a contemporary and trustworthy vibe for electronics retail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAriYx5amrq2L2LMDfTNeES6WBmihrSwFgNIPQt6cUIxMDOn1dYFNzU5oy2hEOKdKEBI7YZ89CyzNOqpZTWPmW8EOZA5fR_hvayurHJLuQ2bWlVme7eXEI6dznECpZ_KixKS3jd0eDylZIBC7CX0wDKdf5t9BWyv39-BQp14Wi7SL8J-dglW0cb-9OXaU5WVr2mgzTNP2XuZeHpkNYkRfpnlZVh1J1-CsfopKsIYjYv2kfca19jkoQ8cWqViizhL0AyvWY8CbmX874O"/>
+<span class="absolute top-base left-base bg-primary text-on-primary px-sm py-xs rounded-full font-label-md text-[12px] uppercase">Sale</span>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">ProConnect X</h3>
+<p class="font-body-md text-body-md font-bold text-primary">KSh 28,999</p>
+<button class="w-full bg-[#25D366] text-white py-base rounded-lg flex items-center justify-center gap-sm font-label-md hover:brightness-110 transition-all">
+                             Order via WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant/30 hover:shadow-lg transition-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully designed minimalist armchair upholstered in a deep moss green fabric, placed in a bright, modern living room corner. Soft natural light streams through a nearby window, casting gentle shadows. The room features terracotta accents and clean white walls, creating a serene, sophisticated African interior design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoMqzNxxzNMauDlmOSDQjsY8cWcwx0xq_4_kXYumKq0SzLCvSXKSy_hgbF0r-9x91HUkQbb7HEOeRYxx7zlmbgcKq3nfxw8iFCpFQv_pFwaXRFmCfd5SuAL4I46gr9PZ8hlaaeo3GEkwk-Yauest7NYo5TG6OayQxYOIwDbAIRinffLPmrQyc4vWMvKhadyJAX-VwkLQ-Zgwi_wBuF7ASLwBgxN69htMfAofgJSdpmFYytZ9HNJC4fpG1423XzZZm7Ifg0DSdk5lhI"/>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Savannah Lounge</h3>
+<p class="font-body-md text-body-md font-bold text-primary">KSh 12,500</p>
+<button class="w-full bg-[#25D366] text-white py-base rounded-lg flex items-center justify-center gap-sm font-label-md hover:brightness-110 transition-all">
+                             Order via WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant/30 hover:shadow-lg transition-shadow group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A collection of luxury skincare products in minimalist glass bottles, arranged artistically on a textured stone surface. The color palette uses soft creams, muted terracottas, and deep greens. The scene is illuminated with soft, professional beauty lighting that emphasizes the high-quality, organic ingredients and elegant packaging." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ_G6VGOxy4IK94XGOUt8AROCb9n00brOmwdvK4X34MsuhNo_TrznOh-q6B_1c7Ey8TRySEaMUV06gKlRqUE7jpJeCHV87hCkXj2Uj6NovcvWghoVFRLSri3BYjJ-KLNSmMsdx5wnW_aP2pibPZlb8c0_iMCskGaSj0pMPt3QlOLbIYahIrE-l2u2wFOD24Gorasx-3pRjvGPqrdUX5J52w3BCyWt_F7-m-Q5Dl1Pk--8yxn5Qvs8VzdbQ-nsCcfimW0aR8JlpXP9S"/>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Glow Serum</h3>
+<p class="font-body-md text-body-md font-bold text-primary">KSh 2,150</p>
+<button class="w-full bg-[#25D366] text-white py-base rounded-lg flex items-center justify-center gap-sm font-label-md hover:brightness-110 transition-all">
+                             Order via WhatsApp
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location -->
+<section class="py-lg px-margin-mobile md:px-margin-desktop bg-surface flex flex-col md:flex-row gap-lg">
+<div class="flex-1 space-y-md">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Find Us</h2>
+<div class="space-y-base">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-label-md text-label-md">Main Store</p>
+<p class="text-on-surface-variant">123 Kenyatta Avenue, CBD<br/>Nairobi, Kenya</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="font-label-md text-label-md">Business Hours</p>
+<p class="text-on-surface-variant">Mon - Sat: 8:00 AM - 8:00 PM<br/>Sun: 10:00 AM - 4:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary">phone_iphone</span>
+<div>
+<p class="font-label-md text-label-md">Quick Contact</p>
+<p class="text-on-surface-variant">+254 700 000 000<br/>info@shoplocal.ke</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 bg-surface-container rounded-xl overflow-hidden border border-outline-variant/30 min-h-[300px]">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="A clean, minimalist stylized map showing the bustling streets of Nairobi's central business district. The map uses a sophisticated color palette of soft grays, terracotta markers, and deep green paths. It emphasizes clarity and ease of navigation while maintaining a modern, designer look that fits perfectly within a high-end retail website." data-location="Nairobi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBBTinWhHf8VvAIr5SN4TtD19Q_MGk7VlvlvPsRVd_O6rPymAlI1Pv7OXExmhXcE5cnRl_ZZAFg0pYMptnPQ1HhtXSzlpbUj7PcHQx8ezXisDYLS7fDNctnoHTbIfgzkHuPBv9dB2czH7-GTqDp0D6LweH6jfGFKIvOmEUp2vEBcr_hBXW4CaUID_ouXOS--fmgmdtG3aMgE2Zbt0qmp9k1N6pyrrqtOhZ-f6HWe_U7DRtG5d55v7TXkaVw3k4qYt8QH7jn6fBVnAH"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-lg px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-md bg-surface-container-highest border-t border-outline-variant/20">
+<div class="space-y-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">ShopLocal</div>
+<p class="text-on-surface-variant font-body-sm text-body-sm max-w-xs">Connecting African artisans and quality global brands with local communities. Quality retail, reimagined for you.</p>
+<div class="flex gap-md pt-base">
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#"><span class="material-symbols-outlined">send</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-base uppercase">Company</h4>
+<ul class="space-y-xs">
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">About Us</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Store Locator</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Sustainability</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-base uppercase">Help &amp; Support</h4>
+<ul class="space-y-xs">
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Contact</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Shipping Policy</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Returns</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">FAQs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-base uppercase">Newsletter</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-base">Subscribe for exclusive offers and local store updates.</p>
+<div class="flex">
+<input class="flex-1 bg-surface border border-outline-variant px-md py-base rounded-l-lg focus:ring-1 focus:ring-primary focus:border-primary outline-none" placeholder="Your email" type="email"/>
+<button class="bg-primary text-on-primary px-md py-base rounded-r-lg font-label-md hover:bg-primary-container transition-all">Join</button>
+</div>
+</div>
+<div class="col-span-1 md:col-span-4 pt-lg mt-md border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 ShopLocal Retail. All rights reserved.</p>
+<div class="flex gap-md">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary underline" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple parallax-like scroll effect for hero image
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImage = document.querySelector('section img');
+            if(heroImage) {
+                heroImage.style.transform = `translateY(${scrolled * 0.3}px)`;
+            }
+        });
+
+        // Interactive hover states for product cards
+        const productCards = document.querySelectorAll('.group');
+        productCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.classList.add('terracotta-shadow');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('terracotta-shadow');
+            });
+        });
+    </script>
+</body></html>
